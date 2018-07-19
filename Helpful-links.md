@@ -9,3 +9,6 @@ https://github.com/bvaughn/react-virtualized
 
 * Possible alternative to nginx  
 https://www.envoyproxy.io/docs/envoy/latest/
+
+* Add hsts server to production  
+https://www.nginx.com/blog/http-strict-transport-security-hsts-and-nginx/
