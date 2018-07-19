@@ -1,5 +1,11 @@
-* https://www.opsdash.com/blog/job-queues-in-go.html
+* Helpful tips for the current job queue implementation  
+https://www.opsdash.com/blog/job-queues-in-go.html
 
-* https://github.com/Microsoft/vscode-recipes/tree/master/Next-js
+* VS-Code recipes  
+https://github.com/Microsoft/vscode-recipes/tree/master/Next-js
 
-* https://github.com/bvaughn/react-virtualized
+* Rendering long lists in react  
+https://github.com/bvaughn/react-virtualized
+
+* Possible alternative to nginx  
+https://www.envoyproxy.io/docs/envoy/latest/
