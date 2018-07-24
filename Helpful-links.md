@@ -11,4 +11,7 @@ https://github.com/bvaughn/react-virtualized
 https://www.envoyproxy.io/docs/envoy/latest/
 
 * Add hsts server to production  
-https://www.nginx.com/blog/http-strict-transport-security-hsts-and-nginx/
+https://www.nginx.com/blog/http-strict-transport-security-hsts-and-nginx/ 
+
+* SQL features not implemented in sqlite:   
+https://sqlite.org/omitted.html
