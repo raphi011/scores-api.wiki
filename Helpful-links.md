@@ -1,3 +1,6 @@
+* Maria DB Docker   
+https://mariadb.com/resources/blog/mariadb-and-docker-use-cases-part-1
+
 * Helpful tips for the current job queue implementation  
 https://www.opsdash.com/blog/job-queues-in-go.html
 
