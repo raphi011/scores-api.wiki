@@ -1,3 +1,6 @@
+* Go hot reloading?   
+https://www.zachjohnsondev.com/posts/go-docker-hot-reload-example/   
+
 * Go migrate   
 https://github.com/golang-migrate/migrate
 
