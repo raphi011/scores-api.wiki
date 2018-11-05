@@ -1,3 +1,6 @@
+* Go Code review   
+https://github.com/golang/go/wiki/CodeReviewComments
+
 * Go hot reloading?   
 https://www.zachjohnsondev.com/posts/go-docker-hot-reload-example/   
 
