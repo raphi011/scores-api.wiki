@@ -1,3 +1,6 @@
+* Practical introduction to logstash  
+https://www.elastic.co/blog/a-practical-introduction-to-logstash
+
 * Go Code review   
 https://github.com/golang/go/wiki/CodeReviewComments
 
