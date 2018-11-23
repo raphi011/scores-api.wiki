@@ -1,3 +1,6 @@
+* e2e testing  
+www.cypress.io
+
 * Drag and drop (Tournament Raster)   
 https://shopify.github.io/draggable/
 
