@@ -1,3 +1,6 @@
+* Plugin system   
+https://github.com/hashicorp/go-plugin
+
 * e2e testing  
 www.cypress.io
 
