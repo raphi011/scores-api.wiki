@@ -14,10 +14,7 @@ https://shopify.github.io/draggable/
 https://www.elastic.co/blog/a-practical-introduction-to-logstash
 
 * Go Code review   
-https://github.com/golang/go/wiki/CodeReviewComments
-
-* Go hot reloading?   
-https://www.zachjohnsondev.com/posts/go-docker-hot-reload-example/   
+https://github.com/golang/go/wiki/CodeReviewComments 
 
 * Go migrate   
 https://github.com/golang-migrate/migrate
