@@ -1,3 +1,6 @@
+* Go security   
+https://github.com/pxlpnk/awesome-golang-security/blob/master/README.md
+
 * Plugin system   
 https://github.com/hashicorp/go-plugin
 
