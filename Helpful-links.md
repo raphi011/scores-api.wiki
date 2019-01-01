@@ -1,3 +1,7 @@
+* DB Migrations   
+https://github.com/golang-migrate/migrate   
+https://flywaydb.org/
+
 * Go security   
 https://github.com/pxlpnk/awesome-golang-security/blob/master/README.md
 
@@ -15,12 +19,6 @@ https://www.elastic.co/blog/a-practical-introduction-to-logstash
 
 * Go Code review   
 https://github.com/golang/go/wiki/CodeReviewComments 
-
-* Go migrate   
-https://github.com/golang-migrate/migrate
-
-* Maria DB Docker   
-https://mariadb.com/resources/blog/mariadb-and-docker-use-cases-part-1
 
 * Helpful tips for the current job queue implementation  
 https://www.opsdash.com/blog/job-queues-in-go.html
