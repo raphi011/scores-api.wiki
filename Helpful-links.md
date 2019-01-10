@@ -1,3 +1,6 @@
+* SQLx   
+http://jmoiron.github.io/sqlx/
+
 * DB Migrations   
 https://github.com/golang-migrate/migrate   
 https://flywaydb.org/
