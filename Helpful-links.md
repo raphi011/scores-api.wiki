@@ -1,9 +1,17 @@
+### DB Stuff
 * SQLx   
 http://jmoiron.github.io/sqlx/
 
+* Differences Postgresql / Mysql   
+http://mwiki.gichd.org/IM/Difference_MySQL_PostGreSQL
+
 * DB Migrations   
-https://github.com/golang-migrate/migrate   
-https://flywaydb.org/
+https://github.com/golang-migrate/migrate
+
+* SQL features not implemented in sqlite:   
+https://sqlite.org/omitted.html
+
+### Other
 
 * Go security   
 https://github.com/pxlpnk/awesome-golang-security/blob/master/README.md
@@ -35,5 +43,3 @@ https://github.com/bvaughn/react-virtualized
 * Add hsts server to production  
 https://www.nginx.com/blog/http-strict-transport-security-hsts-and-nginx/ 
 
-* SQL features not implemented in sqlite:   
-https://sqlite.org/omitted.html
