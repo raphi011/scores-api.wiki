@@ -11,6 +11,16 @@ https://github.com/golang-migrate/migrate
 * SQL features not implemented in sqlite:   
 https://sqlite.org/omitted.html
 
+### Testing
+* Random struct data   
+https://github.com/wawandco/fako
+
+* e2e testing  
+www.cypress.io
+
+* Go Code review   
+https://github.com/golang/go/wiki/CodeReviewComments
+
 ### Other
 
 * Go security   
@@ -19,17 +29,11 @@ https://github.com/pxlpnk/awesome-golang-security/blob/master/README.md
 * Plugin system   
 https://github.com/hashicorp/go-plugin
 
-* e2e testing  
-www.cypress.io
-
 * Drag and drop (Tournament Raster)   
 https://shopify.github.io/draggable/
 
 * Practical introduction to logstash  
 https://www.elastic.co/blog/a-practical-introduction-to-logstash
-
-* Go Code review   
-https://github.com/golang/go/wiki/CodeReviewComments 
 
 * Helpful tips for the current job queue implementation  
 https://www.opsdash.com/blog/job-queues-in-go.html
