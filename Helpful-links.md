@@ -11,6 +11,13 @@ https://github.com/golang-migrate/migrate
 * SQL features not implemented in sqlite:   
 https://sqlite.org/omitted.html
 
+### Scraping
+* gocolly   
+https://github.com/gocolly/colly
+
+* guide   
+https://www.devdungeon.com/content/web-scraping-go
+
 ### Testing
 * Random struct data   
 https://github.com/wawandco/fako
