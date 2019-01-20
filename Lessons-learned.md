@@ -7,6 +7,6 @@
 * This does NOT mean you should not write unit tests - sometimes **TDD** can help you find out how your interfaces should look like and get a certain amount of trust that the function does what you want it to do.   
 
    Often though they are a burden over time:
-Unit tests that are so granular that they can be tested without mocks often don't change very often anymore resulting in 'wasted' developer time (writing the unit tests) and cpu cycles (ci-builds) while testing because something is tested over and over even though nothing has changed. Because writing these tests in this case is only done once and unit tests are the fastest kind of tests to execute this is a minor problem.
+Unit tests that are so granular that they can be tested without mocks often don't change very often anymore resulting in 'wasted' developer time (writing the unit tests) and cpu cycles (ci-builds) because something is tested over and over even though nothing has changed. Because writing these tests in this case is only done once and unit tests are the fastest kind of tests to execute this is a minor problem.
 
    The bigger problem are tests that depend heavily on mocks and often have to be updated even though the signature of functions haven't changed. TODO: explain more precisely and give examples.
