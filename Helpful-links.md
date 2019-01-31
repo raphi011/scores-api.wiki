@@ -1,3 +1,6 @@
+* TSLint to ESLint   
+http://artsy.github.io/blog/2019/01/29/from-tslint-to-eslint/
+
 ### DB Stuff
 * SQLx   
 http://jmoiron.github.io/sqlx/
