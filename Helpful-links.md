@@ -1,3 +1,6 @@
+* React spring (animations)   
+https://github.com/react-spring/react-spring
+
 * TSLint to ESLint   
 http://artsy.github.io/blog/2019/01/29/from-tslint-to-eslint/
 
