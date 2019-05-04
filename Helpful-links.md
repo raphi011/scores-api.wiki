@@ -5,6 +5,9 @@ https://github.com/react-spring/react-spring
 http://artsy.github.io/blog/2019/01/29/from-tslint-to-eslint/
 
 ### DB Stuff
+* Nice article   
+https://jbrandhorst.com/post/postgres/
+
 * SQLx   
 http://jmoiron.github.io/sqlx/
 
