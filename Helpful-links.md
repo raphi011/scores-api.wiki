@@ -1,3 +1,6 @@
+* Go performance   
+https://github.com/golang/go/wiki/Performance
+
 * React spring (animations)   
 https://github.com/react-spring/react-spring
 
