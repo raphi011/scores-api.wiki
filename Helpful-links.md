@@ -29,6 +29,9 @@ https://sqlite.org/omitted.html
 * gocolly   
 https://github.com/gocolly/colly
 
+* geziyor   
+https://github.com/geziyor/geziyor
+
 * guide   
 https://www.devdungeon.com/content/web-scraping-go
 
