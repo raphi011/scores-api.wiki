@@ -1,6 +1,8 @@
-* Errors:   https://godoc.org/upspin.io/errors
+* Errors:   
+https://godoc.org/upspin.io/errors
 
-* Github Readme Labels examples: https://github.com/etcd-io/etcd
+* Github Readme Labels examples:   
+https://github.com/etcd-io/etcd
 
 * Material UI components library   
 https://mui-treasury.com/
