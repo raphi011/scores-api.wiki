@@ -1,3 +1,5 @@
+* Errors:   https://godoc.org/upspin.io/errors
+
 * Github Readme Labels examples: https://github.com/etcd-io/etcd
 
 * Material UI components library   
