@@ -1,3 +1,6 @@
+* next.js guide   
+https://freecodecamp.org/news/the-next-js-handbook
+
 * Errors:   
 https://godoc.org/upspin.io/errors
 
